@@ -224,4 +224,21 @@ This project provided practical experience with:
 
 ---
 
+## 📸 Project Screenshots
+
+### AI Assistant
+![Homepage](public/screenshots/home.png)
+
+### Document AI
+![Document AI](public/screenshots/documents.png)
+
+### Image Studio
+![Image Studio](public/screenshots/images.png)
+
+### Voice Assistant
+![Voice Assistant](public/screenshots/voice.png)
+
+### Video Studio
+![Video Studio](public/screenshots/video.png)
+
 ⭐ If you find this project interesting, consider starring the repository!
